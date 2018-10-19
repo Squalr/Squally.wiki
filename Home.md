@@ -1,8 +1,8 @@
 ### Getting Started
 
 ### Debugging
-*   How Crash Reports Are Generated and Stored
-*   Reading Crash Reports
+*   [How Crash Reports Are Generated and Stored](https://github.com/zcanann/Squally/wiki/How-Crash-Reports-Are-Generated-and-Stored)
+*   [Reading Crash Reports](https://github.com/zcanann/Squally/wiki/Reading-Crash-Reports)
 
 ### Building Releases
 *   Release Numbering / Hotfixes
