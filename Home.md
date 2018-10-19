@@ -9,7 +9,7 @@
 *   Build Instructions Linux
 
 ### Distribution
-*   itch.io
+*   [itch.io](https://github.com/zcanann/Squally/wiki/Pushing-To-Itch.Io)
 *   steam
 
 ### Minigames
