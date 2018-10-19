@@ -16,5 +16,13 @@ You can build Squally by clicking the "Build" button in the bottom blue bar, the
 
 ### Minigames
 *   [Hexus](https://github.com/zcanann/Squally/wiki/Hexus)
-*   ...
-*   ...
+*   [Squall-ball](https://github.com/zcanann/Squally/wiki/Squall-ball)
+*   Super Awesome Space game
+*   Something else
+
+### Story Mode
+*   Combat
+*   Exploring
+*   Unlockables
+*   NPC List
+*   Easter Eggs
