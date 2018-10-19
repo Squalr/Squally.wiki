@@ -10,7 +10,7 @@
 
 ### Distribution
 *   [itch.io](https://github.com/zcanann/Squally/wiki/Pushing-To-Itch.Io)
-*   steam
+*   [Steam](https://github.com/zcanann/Squally/wiki/Pushing-To-Steam)
 
 ### Minigames
 *   Hexus
