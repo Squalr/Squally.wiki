@@ -5,7 +5,7 @@
 *   [Reading Crash Reports](https://github.com/zcanann/Squally/wiki/Reading-Crash-Reports)
 
 ### Building Releases
-*   Release Numbering / Hotfixes
+*   [Release Numbering / Hotfixes](https://github.com/zcanann/Squally/wiki/Release-Numbering---Hotfixes)
 *   Compile Flags / CMAKE Options
 *   [Python Scripts](https://github.com/zcanann/Squally/wiki/Python-Scripts)
 *   [Build Instructions PC](https://github.com/zcanann/Squally/wiki/Build-Instructions-PC)
