@@ -1,3 +1,4 @@
+## Development
 ### Getting Started
 Clone this repo
 ```
@@ -14,6 +15,13 @@ You can build Squally by clicking the "Build" button in the bottom blue bar, the
 *   [How Crash Reports Are Generated and Stored](https://github.com/zcanann/Squally/wiki/How-Crash-Reports-Are-Generated-and-Stored)
 *   [Reading Crash Reports](https://github.com/zcanann/Squally/wiki/Reading-Crash-Reports)
 
+### Minigames
+*   [Hexus](https://github.com/zcanann/Squally/wiki/Hexus)
+*   ...
+*   ...
+
+## Publishing
+
 ### Building Releases
 *   [Release Numbering / Hotfixes](https://github.com/zcanann/Squally/wiki/Release-Numbering---Hotfixes)
 *   [Compile Flags / CMAKE Options](https://github.com/zcanann/Squally/wiki/Compile-Flags---CMAKE-Options)
@@ -25,8 +33,3 @@ You can build Squally by clicking the "Build" button in the bottom blue bar, the
 ### Distribution
 *   [itch.io](https://github.com/zcanann/Squally/wiki/Pushing-To-Itch.Io)
 *   [Steam](https://github.com/zcanann/Squally/wiki/Pushing-To-Steam)
-
-### Minigames
-*   [Hexus](https://github.com/zcanann/Squally/wiki/Hexus)
-*   ...
-*   ...
