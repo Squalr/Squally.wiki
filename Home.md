@@ -13,6 +13,6 @@
 *   [Steam](https://github.com/zcanann/Squally/wiki/Pushing-To-Steam)
 
 ### Minigames
-*   Hexus
+*   [Hexus](https://github.com/zcanann/Squally/wiki/Hexus)
 *   ...
 *   ...
