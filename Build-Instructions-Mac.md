@@ -12,5 +12,5 @@ mv Launcher.dSYM ~/Desktop
 mv Squally.dSYM ~/Desktop
 strip Launcher
 strip Squally
-# compress bin/Squally.app (recommend using lzma, it's half the size of zip)
-# compress symbols (recommend using lzma, it's a quarter the size of zip)
+compress bin/Squally.app (recommend using lzma, it's half the size of zip)
+compress symbols (recommend using lzma, it's a quarter the size of zip)
