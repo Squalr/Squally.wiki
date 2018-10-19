@@ -5,8 +5,3 @@ TBD
 Pinball, but Squally is the ball. Bumpers are editable
 
 ## Implementation Details
-
-### States
-
-### Ai Implementation
-
