@@ -21,7 +21,6 @@ cd cmake-$version.$build/
 make -j4
 sudo make install
 cmake --version
-
 ```
 Build Squally executable
 ```
@@ -49,6 +48,8 @@ cmake --version
 ```
 Build Squally executable
 ```
+apt-get install build-essential libgtk-3-dev
+apt-get install libgtkmm-3.0-dev
 cd ../Squally
 mkdir build64
 cd build64
