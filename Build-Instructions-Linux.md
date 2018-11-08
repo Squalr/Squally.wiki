@@ -3,7 +3,7 @@ grab a copy of https://github.com/ValveSoftware/steam-runtime
 cd /tmp;
 git clone git@github.com:ValveSoftware/steam-runtime.git
 cd steam-runtime;
-git clone git@github.com:zcanann/Squally.git
+git clone --recurse-submodules git@github.com:zcanann/Squally.git
 ./setup_chroot.sh --i386
 ```
 Install a newer version of cmake
