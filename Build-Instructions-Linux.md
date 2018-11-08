@@ -18,6 +18,7 @@ cd cmake-$version.$build/
 make -j4
 sudo make install
 cmake --version
+
 ```
 Build Squally executable
 ```
@@ -25,6 +26,7 @@ cd ../Squally
 mkdir build
 cd build
 cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/tmp/steam-runtime/Squally/
+
 ```
 
 
