@@ -39,7 +39,7 @@ Build Squally executable
 cd ../Squally
 mkdir build
 cd build
-cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/tmp/steam-runtime/Squally/
+cmake .. -DCMAKE_BUILD_TYPE=RelWithDebug -DCMAKE_INSTALL_PREFIX=/tmp/steam-runtime/Squally/
 
 ```
 
