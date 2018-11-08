@@ -32,7 +32,7 @@ cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_INSTALL_PREFIX=/tmp/steam-run
 
 ```
 
-#64 bit
+## 64 bit
 ```
 schroot --chroot steamrt_scout_amd64
 version=3.12
