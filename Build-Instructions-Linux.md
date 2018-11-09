@@ -61,6 +61,7 @@ make install
 Build Squally executable
 ```
 cd ../Squally
+#comment out $<$<PLATFORM_ID:Linux>:HAVE_SYS_RANDOM_H> in external/breakpad/CmakeLists.txt
 mkdir build64
 cd build64
 cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_INSTALL_PREFIX=/tmp/steam-runtime/Squally/
@@ -77,7 +78,6 @@ cp /usr/lib/x86_64-linux-gnu/libcairomm-1.0.so.1 .
 rm steam_appid.txt
 cd ../;
 tar -czvf Squally-linux-1.0.3-DONOTRELEASE.tar.gz Squally
-
 ```
 
 
