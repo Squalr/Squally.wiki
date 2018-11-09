@@ -64,6 +64,19 @@ cd ../Squally
 mkdir build64
 cd build64
 cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_INSTALL_PREFIX=/tmp/steam-runtime/Squally/
+make
+cd bin/RelWithDebInfo/Squally
+cp /usr/lib/x86_64-linux-gnu/libgtk-3.so.0 .
+cp /usr/lib/libgtkmm-3.0.so.1 .
+cp /usr/lib/x86_64-linux-gnu/libgiomm-2.4.so.1 .
+cp /usr/lib/x86_64-linux-gnu/libglibmm-2.4.so.1 .
+cp /usr/lib/libgdkmm-3.0.so.1 .
+cp /usr/lib/x86_64-linux-gnu/libatkmm-1.6.so.1 .
+cp /usr/lib/x86_64-linux-gnu/libpangomm-1.4.so.1 .
+cp /usr/lib/x86_64-linux-gnu/libcairomm-1.0.so.1 .
+rm steam_appid.txt
+cd ../;
+tar -czvf Squally-linux-1.0.3-DONOTRELEASE.tar.gz
 
 ```
 
