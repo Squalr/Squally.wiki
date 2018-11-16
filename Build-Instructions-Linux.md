@@ -49,7 +49,8 @@ cmake --version
 Install Dependencies
 ```
 apt-get install build-essential libgtk-3-dev
-apt-get install libgtkmm-3.0-dev
+apt-get install libgtkmm-3.0-dev 
+apt-get install texinfo
 wget http://ftp.gnu.org/gnu/binutils/binutils-2.31.tar.gz
 tar -xvf binutils-2.31.tar.gz
 cd binutils-2.31
@@ -57,6 +58,8 @@ cd binutils-2.31
 make
 make install
 ```
+
+TODO: compile git from source
 
 Build Squally executable
 ```
