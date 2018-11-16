@@ -50,7 +50,7 @@ Install Dependencies
 ```
 apt-get install build-essential libgtk-3-dev
 apt-get install libgtkmm-3.0-dev 
-apt-get install texinfo libbison-dev
+apt-get install texinfo libbison-dev flex
 wget http://ftp.gnu.org/gnu/binutils/binutils-2.31.tar.gz
 tar -xvf binutils-2.31.tar.gz
 cd binutils-2.31
