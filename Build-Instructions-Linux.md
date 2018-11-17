@@ -76,6 +76,10 @@ cd build64
 cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_INSTALL_PREFIX=/tmp/steam-runtime/Squally/
 make
 cd bin/RelWithDebInfo/Squally
+
+objcopy --only-keep-debug Squally Squally.pdb
+strip --strip-debug --strip-unneeded Squally
+
 cp /usr/lib/x86_64-linux-gnu/libgtk-3.so.0 .
 cp /usr/lib/libgtkmm-3.0.so.1 .
 cp /usr/lib/x86_64-linux-gnu/libgiomm-2.4.so.1 .
