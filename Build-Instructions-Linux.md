@@ -88,6 +88,7 @@ cp /usr/lib/libgdkmm-3.0.so.1 .
 cp /usr/lib/x86_64-linux-gnu/libatkmm-1.6.so.1 .
 cp /usr/lib/x86_64-linux-gnu/libpangomm-1.4.so.1 .
 cp /usr/lib/x86_64-linux-gnu/libcairomm-1.0.so.1 .
+cp /usr/lib/x86_64-linux-gnu/libopenal.so.1 .
 rm steam_appid.txt
 cd ../;
 tar -czvf Squally-linux-1.0.3-DONOTRELEASE.tar.gz Squally
