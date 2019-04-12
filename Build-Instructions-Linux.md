@@ -22,8 +22,8 @@ sudo make install
 cmake --version
 ```
 Build Squally executable
-```
 ## 32 Bit
+```
 cd ../Squally
 mkdir build32
 cd build32
