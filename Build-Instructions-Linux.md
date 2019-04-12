@@ -8,7 +8,6 @@ git clone --recurse-submodules git@github.com:zcanann/Squally.git
 ./setup_chroot.sh --amd64
 ```
 
-## 32 Bit
 Install a newer version of cmake
 ```
 schroot --chroot steamrt_scout_i386
@@ -24,6 +23,7 @@ cmake --version
 ```
 Build Squally executable
 ```
+## 32 Bit
 cd ../Squally
 mkdir build32
 cd build32
@@ -60,7 +60,7 @@ make install
 wget https://github.com/glfw/glfw/releases/download/3.2.1/glfw-3.2.1.zip
 unzip glfw-3.2.1.zip
 cd glfw-3.2.1
-cmake
+cmake .
 make
 make install
 ```
