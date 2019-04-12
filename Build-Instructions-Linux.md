@@ -8,7 +8,7 @@ git clone --recurse-submodules git@github.com:zcanann/Squally.git
 ./setup_chroot.sh --amd64
 ```
 
-##Install a newer version of cmake
+## Install a newer version of cmake
 32 bit:
 ```
 schroot --chroot steamrt_scout_i386
@@ -38,8 +38,8 @@ cmake --version
 
 ```
 
-Build Squally executable
-## 32 Bit
+## Build Squally executable
+32 Bit:
 ```
 cd ../Squally
 mkdir build32
