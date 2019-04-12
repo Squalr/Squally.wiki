@@ -8,7 +8,8 @@ git clone --recurse-submodules git@github.com:zcanann/Squally.git
 ./setup_chroot.sh --amd64
 ```
 
-Install a newer version of cmake
+##Install a newer version of cmake
+32 bit:
 ```
 schroot --chroot steamrt_scout_i386
 version=3.12
@@ -21,18 +22,8 @@ make -j4
 sudo make install
 cmake --version
 ```
-Build Squally executable
-## 32 Bit
-```
-cd ../Squally
-mkdir build32
-cd build32
-cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_INSTALL_PREFIX=/tmp/steam-runtime/Squally/
 
-```
-
-## 64 bit
-Install a newer version of cmake
+64 bit:
 ```
 schroot --chroot steamrt_scout_amd64
 version=3.12
@@ -46,6 +37,17 @@ sudo make install
 cmake --version
 
 ```
+
+Build Squally executable
+## 32 Bit
+```
+cd ../Squally
+mkdir build32
+cd build32
+cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_INSTALL_PREFIX=/tmp/steam-runtime/Squally/
+
+```
+
 Install Dependencies
 ```
 apt-get install build-essential libgtk-3-dev
