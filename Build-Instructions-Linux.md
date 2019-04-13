@@ -13,7 +13,7 @@ sudo ./setup_chroot.sh --amd64
 sudo apt-get install build-essential libgtk-3-dev
 sudo apt-get install libgtkmm-3.0-dev 
 sudo apt-get install texinfo libbison-dev flex
-sudo apt-get install build-ninja
+sudo apt-get install ninja-build
 sudo apt-get install libalut-dev
 sudo apt-get install libmpg123-dev
 wget http://ftp.gnu.org/gnu/binutils/binutils-2.31.tar.gz
