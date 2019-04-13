@@ -8,6 +8,26 @@ git clone --recurse-submodules git@github.com:zcanann/Squally.git
 ./setup_chroot.sh --amd64
 ```
 
+## Install Dependencies
+```
+sudo apt-get install build-essential libgtk-3-dev
+sudo apt-get install libgtkmm-3.0-dev 
+sudo apt-get install texinfo libbison-dev flex
+sudo apt-get install build-ninja
+wget http://ftp.gnu.org/gnu/binutils/binutils-2.31.tar.gz
+tar -xvf binutils-2.31.tar.gz
+cd binutils-2.31
+./configure
+make
+sudo make install
+wget https://github.com/glfw/glfw/releases/download/3.2.1/glfw-3.2.1.zip
+unzip glfw-3.2.1.zip
+cd glfw-3.2.1
+cmake .
+make
+sudo make install
+```
+
 ## Install a newer version of cmake
 32 bit:
 ```
@@ -46,25 +66,6 @@ mkdir build32
 cd build32
 cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_INSTALL_PREFIX=/tmp/steam-runtime/Squally/
 
-```
-
-Install Dependencies
-```
-apt-get install build-essential libgtk-3-dev
-apt-get install libgtkmm-3.0-dev 
-apt-get install texinfo libbison-dev flex
-wget http://ftp.gnu.org/gnu/binutils/binutils-2.31.tar.gz
-tar -xvf binutils-2.31.tar.gz
-cd binutils-2.31
-./configure
-make
-make install
-wget https://github.com/glfw/glfw/releases/download/3.2.1/glfw-3.2.1.zip
-unzip glfw-3.2.1.zip
-cd glfw-3.2.1
-cmake .
-make
-make install
 ```
 
 TODO: compile git from source
