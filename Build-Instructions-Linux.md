@@ -19,6 +19,7 @@ sudo apt-get install texinfo libbison-dev flex
 sudo apt-get install ninja-build
 sudo apt-get install libalut-dev
 sudo apt-get install libmpg123-dev
+sudo apt-get install libglu1-mesa-dev freeglut3-dev mesa-common-dev
 wget http://ftp.gnu.org/gnu/binutils/binutils-2.31.tar.gz
 tar -xvf binutils-2.31.tar.gz
 cd binutils-2.31
