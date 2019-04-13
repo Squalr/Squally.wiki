@@ -4,6 +4,9 @@ cd /tmp;
 git clone git@github.com:ValveSoftware/steam-runtime.git
 cd steam-runtime;
 git clone --recurse-submodules git@github.com:zcanann/Squally.git
+cd Squally
+sudo python ./dep.py init
+cd ..
 sudo ./setup_chroot.sh --i386
 sudo ./setup_chroot.sh --amd64
 ```
