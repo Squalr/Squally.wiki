@@ -14,6 +14,7 @@ sudo apt-get install build-essential libgtk-3-dev
 sudo apt-get install libgtkmm-3.0-dev 
 sudo apt-get install texinfo libbison-dev flex
 sudo apt-get install build-ninja
+sudo apt-get install libalut-dev
 wget http://ftp.gnu.org/gnu/binutils/binutils-2.31.tar.gz
 tar -xvf binutils-2.31.tar.gz
 cd binutils-2.31
