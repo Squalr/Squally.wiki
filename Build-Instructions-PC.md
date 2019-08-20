@@ -1,3 +1,1 @@
-- Compile the CMAKE with the RelWithDebugInfo profile
-- Move the .pdb files to another directory and save these
-- Publish the remaining files
+See readme
