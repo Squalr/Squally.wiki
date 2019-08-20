@@ -73,8 +73,6 @@ cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_INSTALL_PREFIX=/tmp/steam-run
 
 ```
 
-TODO: compile git from source
-
 Build Squally executable
 ```
 cd ../Squally
