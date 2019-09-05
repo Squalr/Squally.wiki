@@ -47,16 +47,6 @@ cmake --version
 
 ```
 
-## Build Squally executable
-32 Bit:
-```
-cd ../Squally
-mkdir build32
-cd build32
-cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_INSTALL_PREFIX=/tmp/steam-runtime/Squally/
-
-```
-
 Build Squally executable
 ```
 cd ../Squally
