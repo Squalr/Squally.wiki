@@ -7,7 +7,6 @@ git clone --recurse-submodules git@github.com:zcanann/Squally.git
 cd Squally
 sudo python ./dep.py init
 cd ..
-sudo ./setup_chroot.sh --i386
 sudo ./setup_chroot.sh --amd64
 ```
 
@@ -31,21 +30,6 @@ cd glfw-3.2.1
 cmake .
 make
 sudo make install
-```
-
-## Install a newer version of cmake
-32 bit:
-```
-schroot --chroot steamrt_scout_i386
-version=3.12
-build=3
-wget https://cmake.org/files/v$version/cmake-$version.$build.tar.gz --no-check-certificate
-tar -xzvf cmake-$version.$build.tar.gz
-cd cmake-$version.$build/
-./bootstrap
-make -j4
-sudo make install
-cmake --version
 ```
 
 64 bit:
